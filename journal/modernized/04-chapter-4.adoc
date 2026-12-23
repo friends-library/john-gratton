@@ -159,7 +159,7 @@ I told him we would not, for it was in vain to go to him, except we would give h
 Then said he, "`You must appear before the judge.`"
 I seemed willing to that, and told him,
 it might do well to let him know how we were abused by him, and his men the bailiffs;
-for we are hurried to the court sessions, because we cannot give you money,
+for we are hurried to the assizes and sessions, because we cannot give you money,
 and people of other opinions, who can give you money, you leave at home; yes, said I,
 to my own knowledge, you left one at home for one groat.
 We were many Friends together,
@@ -211,7 +211,7 @@ I had some acquaintance with one John Buzston, to whose house I went,
 and he bid me welcome.
 I acquainted him I had a desire to have a meeting, and they acquainted the town,
 and about the hour appointed the house was full.
-I was enabled to speak as in the ability of God`'s holy Spirit,
+I was enabled to speak as in the ability of God`'s Holy Spirit,
 and was powerfully carried on for about four hours.
 The meeting ended before twelve, but some stayed till two,
 and the man and his wife were convinced, and both their parents; also the servant man,
@@ -233,7 +233,7 @@ I had a great sense of a deep suffering falling upon me,
 insomuch that I said to a friend, it was so deep I could not see to the bottom of it;
 and I desired in my heart of the Lord, that I might be enabled to stand it.
 Before I got home out of Yorkshire, I had a dream one night, in which I saw,
-as I thought, a great mastiff dog look hold on me,
+as I thought, a great mastiff dog took hold on me,
 and held me by my clothes just by Derby jail.
 I saw it was to no purpose to strive,
 and therefore after I had called to his master to take him off,
@@ -311,7 +311,7 @@ that it was feared she would have died.
 I gave up wife and children, and all I had into the Lord`'s hand, and was contented,
 saying in my heart, after this manner: Life or death, poverty or riches,
 come what will come, the will of the Lord be done.
-But it pleased the Lord that my wife mended again; and.
+But it pleased the Lord that my wife mended again; and
 Oh! how easy I was after I had given up all, and my jail was made a pleasant place to me,
 for the Lord in mercy was with me, so that I even sang a living song of praise;
 for to him praise is due forever more!
@@ -330,7 +330,7 @@ Upon which I came back to prison, and lay quietly till king James set me at libe
 
 After this that jailer went out, and another came in, who was very civil and kind to me,
 and also his wife.
-Towards the spring my eldest son John, died.
+Towards the spring my eldest son John died.
 I obtained liberty to go to see him, but he died that night after he had seen me.
 Some of his last words were,
 that he hoped we should meet where they-- meaning bad men--should not part us anymore.
@@ -578,15 +578,16 @@ I was not easy in my spirit to stay at the house,
 but it was in my mind to go to the graveyard,
 and not to stay till the corpse was carried from the house;
 upon which I left the people at dinner, and went away,
-and when I came at Basford town`'s end, I overtook two men In black raiment,
+and when I came at Basford town`'s end, I overtook two men in black raiment,
 who opened the gate for me, but as I went on,
 it rose in my heart that they were informers; they went on also past the graveyard,
 as though they had been going further,
 though I knew there was no road that way which they went.
-Then I slipped off my horse and went to a style to watch them,
+// lint-disable obsolete-spellings
+Then I slipped off my horse and went to a stile to watch them,
 and saw they went through a village into the Friend`'s ground who lived there,
 and lay down under a hedge till the corpse came near;
-when they arose and put themselves into the, crowd,
+when they arose and put themselves into the crowd,
 all which I saw and was exercised what to do,
 whether I should go into the graveyard or no; for if I should go,
 I knew not but my keeper might be turned out of his place,

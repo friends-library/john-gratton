@@ -2,7 +2,7 @@
 
 After this, two men of the church of England, who wished me well, came to see me,
 and sent for me into the jailer`'s hall; but before I came, another Papist,
-that had been tried for clipping, +++[+++coin]
+that had been tried for clipping, +++[+++coin+++]+++
 got into discourse with them, and vilified their church sadly, and was very high.
 Then I asked a question,--If, said I,
 it can be made to appear that the pope of Rome is not in the apostle Peter`'s spirit,
@@ -46,7 +46,7 @@ urging Christ`'s words, "`Take, eat, this is my body.`"
 I told him, Christ also said, "`The flesh profiteth nothing,
 it is the Spirit that quickeneth; the words that I speak unto you,
 they are spirit and they are life; and he that hath the Son, hath life;
-but he that hath not the Son, hath not life.
+but he that hath not the Son, hath not life.`"
 But the apostle speaking of the children of Israel, 1 Cor. 10. says,
 they were all baptized unto Moses in the cloud and in the sea;
 and they did all eat the same spiritual meat, and did all drink the same spiritual drink;
@@ -79,7 +79,7 @@ Then, said he, Can a man`'s work be said to be done before he be dead?
 I said no.
 Well then, said he, if a man`'s work cannot be tried before it be done, as it cannot,
 nor done before he be dead, it must needs be tried after he is dead,
-and it must be tried by fire, therefore it must needs be purgatory fire.`"
+and it must be tried by fire, therefore it must needs be purgatory fire.
 I asked him what sort of fire it was, whether like that before us, which was a coal fire,
 elementary fire; he said yes.
 I never heard before, said I, that a coal fire could try men`'s works,
@@ -210,7 +210,7 @@ to tell to others how good the Lord hath been to me,
 for which I am deeply engaged to praise his great name.
 
 [.offset]
-+++[+++The following extract is taken from the work above alluded to.]
++++[+++The following extract is taken from the work above alluded to.+++]+++
 
 [.embedded-content-document]
 --
@@ -288,7 +288,7 @@ that is no where commanded, either by Christ or any of his apostles,
 thinking thereby to save my estate, and to live at liberty in the world,
 and enjoy those natural rights and privileges I am a free-born heir to,
 which I see the drunkard, swearer, curser and proud wicked person is not deprived of,
-though he be so wicked, Lastly, seeing I do those things I believe I ought to do,
+though he be so wicked. Lastly, seeing I do those things I believe I ought to do,
 and have not given any just occasion of offence, or done wrong to any man,
 therefore I cannot own myself in a fault, and give monies for a pardon to those,
 who while they are pardoning others,

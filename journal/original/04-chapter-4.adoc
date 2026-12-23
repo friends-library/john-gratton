@@ -235,7 +235,7 @@ I had a great sense of a deep suffering falling upon me,
 insomuch that I said to a friend, it was so deep I could not see to the bottom of it;
 and I desired in my heart of the Lord, that I might be enabled to stand it.
 Before I got home out of Yorkshire, I had a dream one night, in which I saw,
-as I thought, a great mastiff dog look hold on me,
+as I thought, a great mastiff dog took hold on me,
 and held me by my clothes just by Derby jail.
 I saw it was to no purpose to strive,
 and therefore after I had called to his master to take him off,
@@ -313,7 +313,7 @@ that it was feared she would have died.
 I gave up wife and children, and all I had into the Lord`'s hand, and was contented,
 saying in my heart, after this manner: Life or death, poverty or riches,
 come what will come, the will of the Lord be done.
-But it pleased the Lord that my wife mended again; and.
+But it pleased the Lord that my wife mended again; and
 Oh! how easy I was after I had given up all, and my jail was made a pleasant place to me,
 for the Lord in mercy was with me, so that I even sang a living song of praise;
 for to him praise is due forever more!
@@ -512,7 +512,7 @@ yet the sheep and lambs of the flock of Christ Jesus are saved,
 and the lions and bears slain by him, who hath all power in heaven and earth,
 and will deliver all that truly trust in him.
 David said, "`Why do the heathen rage,
-and the people imagine a vain thing The rulers take counsel together against the Lord,
+and the people imagine a vain thing? The rulers take counsel together against the Lord,
 and against his anointed;`" whom the apostle remembered with joy: Acts 4,
 18 to 34. Read it and take courage, you that love our Lord Jesus Christ in sincerity,
 and fear not man; for, if God be for us, who can be against us?
@@ -577,15 +577,16 @@ I was not easy in my spirit to stay at the house,
 but it was in my mind to go to the graveyard,
 and not to stay till the corpse was carried from the house;
 upon which I left the people at dinner, and went away,
-and when I came at Basford town`'s end, I overtook two men In black raiment,
+and when I came at Basford town`'s end, I overtook two men in black raiment,
 who opened the gate for me, but as I went on,
 it rose in my heart that they were informers; they went on also past the graveyard,
 as though they had been going further,
 though I knew there was no road that way which they went.
-Then I slipped off my horse and went to a style to watch them,
+// lint-disable obsolete-spellings
+Then I slipped off my horse and went to a stile to watch them,
 and saw they went through a village into the Friend`'s ground who lived there,
 and lay down under a hedge till the corpse came near;
-when they arose and put themselves into the, crowd,
+when they arose and put themselves into the crowd,
 all which I saw and was exercised what to do,
 whether I should go into the graveyard or no; for if I should go,
 I knew not but my keeper might be turned out of his place,

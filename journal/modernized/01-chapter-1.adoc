@@ -65,7 +65,7 @@ but the will of him that sent me;`" and,
 of the cross; and, "`he that will be my disciple, must deny himself,
 and take up his cross daily and follow me:`" and so the cup he was to drink of,
 and the baptism he was to be baptized with,
-they should +++[+++also drink of and be baptized with.]
+they should +++[+++also drink of and be baptized with.+++]+++
 Oh! it is beyond words, or the depth of man`'s wisdom to reach,
 and yet we must drink of it, and be baptized with his baptism.
 It was he that appeared in me, when I was young, though I knew him not,
@@ -159,7 +159,7 @@ when I had done, I was condemned, and full of sorrow,
 and my spirit would sometimes be more heavy laden after I had done, than before I began,
 being condemned in myself, that I had not prayed in faith, nothing doubting;
 nor in the spirit of prayer and supplication, and I could find no rest to my poor soul.
-I mourned deeply be`' cause I was unholy, and unrighteous,
+I mourned deeply because I was unholy, and unrighteous,
 though my neighbours thought better of me, for I saw my sins and trespasses were many,
 and believed the Scripture that says,
 "`No unclean thing can enter the kingdom of Heaven,`" and without "`holiness,
@@ -212,15 +212,15 @@ who patiently bore the wrath of the king,
 and were put into the fiery furnace and lions`' den; they trusted in God,
 and he delivered them.
 
-I found in Isaiah Ixii.
+I found in Isaiah 62.
 that, in plain words, the Lord commanded those that make mention of the Lord,
 not to keep silence.
 And when the rulers of the Jews commanded the apostles
 not to preach any more in the name of Jesus,
 they answered with a query, "`Whether it be right in the sight of God,
 to obey men rather than God, you judge.
-For we cannot but speak the things which we have heard and seen;
-and they went immediately into the temple, and preached or taught.`"
+For we cannot but speak the things which we have heard and seen;`"
+and they went immediately into the temple, and preached or taught.
 In the next chapter, when the Lord delivered them out of prison,
 they went again into the temple and taught, and one came and told the rulers,
 "`Behold the men whom you put in prison,
@@ -259,7 +259,7 @@ they ought not to forbear their obedience to God to please men;
 nor to be silent at man`'s command, if God command them to preach or teach,
 as he did his servants of old time.
 Those he sends in these days ought to be obedient to God, though man be displeased,
-and cause them to sutler for righteousness sake; the Lord is God, and will help them,
+and cause them to suffer for righteousness sake; the Lord is God, and will help them,
 and recompense them into their bosoms a hundred fold in this life,
 and in the world to come life everlasting.
 
@@ -340,7 +340,7 @@ who has been gracious to my soul, far beyond what I can express;
 living praises be given to his holy Name, forevermore.
 
 I left them, with their dead forms, dead sounds, dead works, yes, all seemed dead to me;
-and to slay there, seeking the living among the dead,
+and to stay there, seeking the living among the dead,
 would not profit my poor soul at all.
 I had this saying in my mind; Whoever is right I know not; but these are wrong,
 their eyes are blinded, their ears are dulled, their hearts are proud, carnal, covetous;
@@ -481,9 +481,9 @@ After I was pretty well again, I went to the moor to pull heath, and being alone
 as my manner was, I was very full of exercise,
 and began to think that that which I had sometimes felt so sweet and precious,
 and sometimes as a swift witness, a reprover, a just judge,
-and a condemner of all unrighteousness, was the holy Spirit of God;
+and a condemner of all unrighteousness, was the Holy Spirit of God;
 and remembered that I had been often visited by it, and yet did not know it.
-For I thought I was not worthy to have the holy Spirit given me,
+For I thought I was not worthy to have the Holy Spirit given me,
 and that it would be presumption in me to expect it; yet now it came into my mind,
 to think much of it, and of its operations and workings in me.
 It darted into my mind, that it was really the Spirit of truth, and I had not felt it,
@@ -541,7 +541,8 @@ there was a woman saw me and called to me, though I went as far from her as I we
 to keep in the road.
 She asked me how I did, and what ailed me to look so?
 I gave her little answer, but said, Not very well; so passed on,
-and coming to a style that was upon the top of a high hill, I sat down upon it;
+// lint-disable obsolete-spellings
+and coming to a stile that was upon the top of a high hill, I sat down upon it;
 and there it was showed me, that if I would be a true follower of the Lamb,
 I must forsake the world, its corrupt ways, fashions, customs, worships,
 and all the vain glory, love and friendship of it.
@@ -625,7 +626,7 @@ In a few days I went to Chesterfield and saw it, and as one that had my wish,
 I read it eagerly; and upon reading where he says the Lord had spoken to him,
 and given to him and Muggleton a commission;
 and that they were the two witnesses spoken of in the 11th
-chapter of the Revelation 1 was ready to believe it.
+chapter of the Revelation, I was ready to believe it.
 
 I borrowed the book then, and afterwards bought it, and as many other of his books,
 as cost me eight shillings, and read them through several times,
@@ -671,7 +672,7 @@ In this time I was sorely tempted, and yet some hope lay very deep,
 that I should meet with Christ in spirit, and know his spirit in my own soul;
 for I understood by the Scriptures, that it was poured forth upon all flesh,
 sons and daughters, and that nothing could be done well pleasing to the Lord out of it,
-and that they who were led and guided by the holy Spirit of God were the sons of God.
+and that they who were led and guided by the Holy Spirit of God were the sons of God.
 I saw that all worship which was not in spirit and in truth, was not acceptable to God;
 for all the prophets and the apostles came in it,
 they having received it according to the prophecy of Joel, chap.
@@ -688,7 +689,7 @@ If I heard any evil reported of the people called Quakers,
 I was glad and took courage to go on,
 slighting the appearance of Truth in my inward parts;
 yet was the love of God so great towards me,
-that he did not take his holy Spirit from me; praises, living praises,
+that he did not take his Holy Spirit from me; praises, living praises,
 to his holy Name forever.
 
 I removed from the place where I had lived all my time; and came to live at Monyash,
@@ -696,7 +697,7 @@ six miles from there.
 I inquired what sorts of professors were there?
 And I found a people called Anabaptists, of whom I knew very little,
 but chose rather to accompany with them, than with the rude worldly ones.
-I conferred much with them, and look a liking to them,
+I conferred much with them, and took a liking to them,
 which brought me acquainted not only with their principles,
 but also with their practices in worship, which when I saw,
 I could say little against them,
@@ -863,8 +864,8 @@ and was deeply baptized with the spirit of judgment and burning;
 and I saw the baptism with the Holy Spirit and fire; and my pride and empty knowledge,
 notions and opinions, yes, my faith that I had got by the wisdom of man, was burned up.
 Oh! the cup that I drank deeply of at that time, is unspeakable.
-When the holy Spirit appeared in me, Jordan overflowed her banks;
-it was deep at that moment of time, but m the midst of judgment the Lord showed mercy.
+When the Holy Spirit appeared in me, Jordan overflowed her banks;
+it was deep at that moment of time, but in the midst of judgment the Lord showed mercy.
 It began to be much in my mind, and I was ready to conclude that what I had felt in me,
 was really the Spirit of the Lord that had waited on me long, and striven with me.
 As I once said to two professors, that something appeared in me,
@@ -876,7 +877,7 @@ nor could they tell me what it was, though I told them that they should inform m
 The appearance of it was mild, meek, low and gentle, and full of good counsel,
 but stood firm always, and condemned evil, reproving,
 rebuking and judging it righteously; so that I was much persuaded,
-in the secret of my heart, that it was the pure, holy Spirit of God;
+in the secret of my heart, that it was the pure, Holy Spirit of God;
 and then I thought if it came not again, my state was dreadful, sad and deplorable.
 I mourned and lamented; but none knew my sorrows but the Lord alone.
 
